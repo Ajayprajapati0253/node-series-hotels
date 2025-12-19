@@ -1,0 +1,19 @@
+{
+  "name": "hello-world-node-playlist",
+  "version": "1.0.0",
+  "description": "its a nodejs tutorial by hello world youtube channel",
+  "license": "ISC",
+  "author": "ajay prajapati",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.2.1",
+    "lodash": "^4.17.21",
+    "mongoose": "^9.0.1",
+    "nodemon": "^3.1.11"
+  }
+}
